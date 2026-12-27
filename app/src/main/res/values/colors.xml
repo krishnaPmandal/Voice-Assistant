@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg_dark">#0A0A14</color>
+    <color name="surface_glass">#1A1A2E</color>
+    <color name="pink_primary">#FF2D78</color>
+    <color name="blue_primary">#2D78FF</color>
+    <color name="white">#FFFFFF</color>
+    <color name="white_60">#99FFFFFF</color>
+    <color name="white_alpha_80">#CCFFFFFF</color>
+    <color name="white_alpha_40">#66FFFFFF</color>
+    <color name="white_alpha_10">#1AFFFFFF</color>
+    <color name="text_primary">#FFFFFF</color>
+    <color name="text_secondary">#B0B0CC</color>
+    <color name="green_online">#00C853</color>
+    <color name="orange_offline">#FF6D00</color>
+</resources>

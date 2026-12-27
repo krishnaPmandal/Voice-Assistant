@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Voice Assistant</string>
+    <string name="listening">Listening…</string>
+    <string name="processing">Processing…</string>
+    <string name="tap_to_speak">Tap mic to speak</string>
+    <string name="pref_name_key">assistant_name</string>
+    <string name="pref_theme_key">app_theme</string>
+    <string name="pref_offline_key">offline_mode</string>
+    <string name="pref_confirm_calls_key">confirm_calls</string>
+    <string name="pref_confirm_sms_key">confirm_sms</string>
+</resources>
